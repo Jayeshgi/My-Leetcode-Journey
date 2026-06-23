@@ -1,43 +1,62 @@
+class Node{
+    int val;
+    int min;
+    public Node(int v, int m){
+        this.val=v;
+        this.min=m;
+    }
+}
 class MinStack {
-    private Stack<Integer> stack;
-    private Stack<Integer> minStack;
-
+    Stack<Node> stack; 
     public MinStack() {
-        stack = new Stack<>();
-        minStack = new Stack<>();
+        stack = new Stack<Node>();
+        
     }
     
     public void push(int val) {
-        stack.push(val);
-        if (minStack.isEmpty()) {
-            minStack.push(val);
-        } else {
-            if (val <= minStack.peek()) {
-                minStack.push(val);
-            }
-        }
+        if(stack. isEmpty()){
+            stack.push(new Node(val,val));
+            return;
+        } 
+           Node nodeTop = stack.peek();
+           int minTop =nodeTop.min;
+           if(val<minTop){
+            stack.push(new Node(val,val));
+           }
+           else{
+            stack.push(new Node(val,minTop));
+           }
     }
     
     public void pop() {
-        if (stack.peek().equals(minStack.peek())) {
-            minStack.pop();
+        if(stack.isEmpty()){
+            return ;
         }
         stack.pop();
     }
+
     
     public int top() {
-        return stack.peek();
+        if(stack.isEmpty()){
+            return -1;
+        }
+        Node nodeTop = stack.peek();
+        return nodeTop.val;
     }
     
     public int getMin() {
-        return minStack.peek();
+        if(stack.isEmpty()){
+            return -1;
+        }
+        Node nodeTop = stack.peek();
+        return nodeTop.min;
     }
 }
 
 /**
  * Your MinStack object will be instantiated and called as such:
  * MinStack obj = new MinStack();
- * obj.push(val);
+ * obj.push(value);
  * obj.pop();
  * int param_3 = obj.top();
  * int param_4 = obj.getMin();
