@@ -1,38 +1,35 @@
+import java.util.*;
+
 class Solution {
     public int evalRPN(String[] tokens) {
-        String expr = "*/+-";
-     Stack<Integer> stack = new Stack<>();
-     for(int i = 0; i<tokens.length; i++){
-        String token = tokens[i];
-       
-        if(expr.contains(token)){
-            int idx2= stack.pop();
-            int idx1 = stack.pop();
-            int result =0;
-           switch(token){
-            case "+":
-            result = idx1 + idx2;
-            break;
+        Stack<Integer> st = new Stack<>();
 
-            case "-":
-            result =idx1 - idx2;
-            break;
-
-            case "*":
-            result = idx1 * idx2;
-            break;
-
-            case "/":
-            result =idx1 / idx2;
-            break;
-           }
-
-           stack.push(result);
+        for (String token : tokens) {
+            if (token.equals("+")) {
+                int b = st.pop();
+                int a = st.pop();
+                st.push(a + b);
+            } 
+            else if (token.equals("-")) {
+                int b = st.pop();
+                int a = st.pop();
+                st.push(a - b);
+            } 
+            else if (token.equals("*")) {
+                int b = st.pop();
+                int a = st.pop();
+                st.push(a * b);
+            } 
+            else if (token.equals("/")) {
+                int b = st.pop();
+                int a = st.pop();
+                st.push(a / b);
+            } 
+            else {
+                st.push(new Integer(token));
+            }
         }
-        else{
-            stack.push(Integer.parseInt(token));
-        }
-     }  
-     return stack.peek();
+
+        return st.pop();
     }
 }
