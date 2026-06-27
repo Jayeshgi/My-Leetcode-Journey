@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0125-valid-palindrome) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1089-duplicate-zeros) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0088-merge-sorted-array) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0485-max-consecutive-ones](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0496-next-greater-element-i) |
@@ -68,5 +70,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
