@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0217-contains-duplicate](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0485-max-consecutive-ones) |
@@ -82,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0724-find-pivot-index) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
