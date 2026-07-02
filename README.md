@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1089-duplicate-zeros) |
 ## String
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0496-next-greater-element-i) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0496-next-greater-element-i) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -76,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0004-median-of-two-sorted-arrays) |
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -102,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 ## Prefix Sum
