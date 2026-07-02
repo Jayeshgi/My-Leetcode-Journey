@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0155-min-stack) |
+| [0622-design-circular-queue](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0622-design-circular-queue) |
 ## Two Pointers
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0496-next-greater-element-i) |
+| [0622-design-circular-queue](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0622-design-circular-queue) |
 | [0724-find-pivot-index](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0739-daily-temperatures) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -140,4 +142,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0112-path-sum) |
+## Linked List
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0622-design-circular-queue) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
