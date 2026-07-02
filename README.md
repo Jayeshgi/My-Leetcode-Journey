@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0125-valid-palindrome) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0599-minimum-index-sum-of-two-lists) |
 ## Array
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0496-next-greater-element-i) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0622-design-circular-queue](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0622-design-circular-queue) |
 | [0724-find-pivot-index](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0739-daily-temperatures) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0496-next-greater-element-i) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0599-minimum-index-sum-of-two-lists) |
 ## Binary Search
 |  |
 | ------- |
