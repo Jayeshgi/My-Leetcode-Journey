@@ -1,102 +1,126 @@
-class ListNode {
-    int val;
-    ListNode next;
-
-    ListNode(int x) {
-        val = x;
-    }
-}
-
 class MyLinkedList {
 
+    class ListNode {
+        int val;
+        ListNode next;
+
+        ListNode(int val) {
+            this.val = val;
+        }
+    }
+
     ListNode head;
+    ListNode tail;
     int size;
 
     public MyLinkedList() {
-        head = new ListNode(0);   // Dummy node
+        head = null;
+        tail = null;
         size = 0;
     }
 
     public int get(int index) {
-
-        if (index < 0 || index >= size) {
+        if (index < 0 || index >= size)
             return -1;
-        }
 
-        // FIX 1:
-        // Since head is a dummy node,
-        // start from head.next.
-        ListNode curr = head.next;
-
+        ListNode temp = head;
         for (int i = 0; i < index; i++) {
-            curr = curr.next;
+            temp = temp.next;
         }
 
-        return curr.val;
+        return temp.val;
     }
 
     public void addAtHead(int val) {
+        ListNode node = new ListNode(val);
 
-        // FIX 2:
-        // Don't do size++ here.
-        // addAtIndex() already increases the size.
-        addAtIndex(0, val);
+        if (head == null) {
+            head = tail = node;
+        } else {
+            node.next = head;
+            head = node;
+        }
+
+        size++;
     }
 
     public void addAtTail(int val) {
+        ListNode node = new ListNode(val);
 
-        // FIX 3:
-        // Don't do size++ here either.
-        addAtIndex(size, val);
+        if (head == null) {
+            head = tail = node;
+        } else {
+            tail.next = node;
+            tail = node;
+        }
+
+        size++;
     }
 
     public void addAtIndex(int index, int val) {
 
-        // FIX 4:
-        // LeetCode says if index < 0,
-        // insert at head.
-        if (index < 0) {
-            index = 0;
-        }
+        if (index < 0 || index > size)
+            return;
 
-        if (index > size) {
+        if (index == 0) {
+            addAtHead(val);
             return;
         }
 
-        ListNode curr = head;
-
-        // Move to the node BEFORE the insertion position.
-        for (int i = 0; i < index; i++) {
-            curr = curr.next;
+        if (index == size) {
+            addAtTail(val);
+            return;
         }
 
-        ListNode newNode = new ListNode(val);
+        ListNode temp = head;
 
-        // Standard insertion
-        newNode.next = curr.next;
-        curr.next = newNode;
+        for (int i = 0; i < index - 1; i++) {
+            temp = temp.next;
+        }
 
-        // FIX 5:
-        // Increase size ONLY here.
+        ListNode node = new ListNode(val);
+        node.next = temp.next;
+        temp.next = node;
+
         size++;
     }
 
     public void deleteAtIndex(int index) {
 
-        if (index < 0 || index >= size) {
+        if (index < 0 || index >= size)
+            return;
+
+        if (index == 0) {
+            head = head.next;
+
+            if (head == null)
+                tail = null;
+
+            size--;
             return;
         }
 
-        ListNode curr = head;
+        ListNode temp = head;
 
-        // Move to node BEFORE the one to delete.
-        for (int i = 0; i < index; i++) {
-            curr = curr.next;
+        for (int i = 0; i < index - 1; i++) {
+            temp = temp.next;
         }
 
-        // Delete node
-        curr.next = curr.next.next;
+        if (temp.next == tail)
+            tail = temp;
+
+        temp.next = temp.next.next;
 
         size--;
     }
 }
+
+/**
+ * Your MyLinkedList object will be instantiated and called as such:
+ * MyLinkedList obj = new MyLinkedList();
+ * int param_1 = obj.get(index);
+ * obj.addAtHead(val);
+ * obj.addAtTail(val);
+ * obj.addAtIndex(index,val);
+ * obj.deleteAtIndex(index);
+ */
