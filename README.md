@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0155-min-stack) |
 | [0622-design-circular-queue](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0622-design-circular-queue) |
+| [0707-design-linked-list](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0707-design-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0622-design-circular-queue) |
+| [0707-design-linked-list](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0707-design-linked-list) |
 ## Queue
 |  |
 | ------- |
