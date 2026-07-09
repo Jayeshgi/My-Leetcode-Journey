@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0004-median-of-two-sorted-arrays) |
+| [0222-count-complete-tree-nodes](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0222-count-complete-tree-nodes) |
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Divide and Conquer
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0136-single-number) |
+| [0222-count-complete-tree-nodes](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0222-count-complete-tree-nodes) |
 ## Sliding Window
 |  |
 | ------- |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0145-binary-tree-postorder-traversal) |
+| [0222-count-complete-tree-nodes](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0226-invert-binary-tree) |
 ## Depth-First Search
 |  |
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0145-binary-tree-postorder-traversal) |
+| [0222-count-complete-tree-nodes](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0226-invert-binary-tree) |
 ## Breadth-First Search
 |  |
