@@ -18,8 +18,6 @@ class Solution {
         
 
     public int minDepth(TreeNode root) {
-        int leftdepth= 0;
-       int rightdepth =0;
        if(root == null){
         return 0;
        } 
