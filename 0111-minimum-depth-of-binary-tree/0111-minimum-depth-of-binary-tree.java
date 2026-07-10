@@ -14,28 +14,25 @@
  * }
  */
 class Solution {
-    public static int minDepthHelper(TreeNode root){
+  
+        
+
+    public int minDepth(TreeNode root) {
         int leftdepth= 0;
        int rightdepth =0;
        if(root == null){
         return 0;
        } 
         if(root.left == null ){
-            return minDepthHelper(root.right)+1;
+            return minDepth(root.right)+1;
         }
         if(root.right == null ){
-            return minDepthHelper(root.left)+1;
+            return minDepth(root.left)+1;
         }
-        int left = minDepthHelper(root.left);
-        int right= minDepthHelper(root.right);
+        int left = minDepth(root.left);
+        int right= minDepth(root.right);
 
         return 1+Math.min(left,right);
-    }
-    public int minDepth(TreeNode root) {
-       
-      
-
-       return minDepthHelper(root);
     
     }
 }
