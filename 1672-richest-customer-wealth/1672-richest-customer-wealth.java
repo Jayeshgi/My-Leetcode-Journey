@@ -1,14 +1,22 @@
 class Solution {
     public int maximumWealth(int[][] accounts) {
-        int max_sum=0;
-        int sum=0;
-        for(int i  =0 ; i < accounts.length ; i++){
-            sum=0;
-            for(int j = 0; j<accounts[i].length; j++){
-            sum =sum + accounts[i][j];
+        int maxWealth = 0;
+        
+        // Loop through each customer (row)
+        for (int i = 0; i < accounts.length; i++) {
+            int currentCustomerWealth = 0;
+            
+            // Sum the money in all bank accounts for the current customer
+            for (int j = 0; j < accounts[i].length; j++) {
+                currentCustomerWealth += accounts[i][j];
             }
-            max_sum = Math.max(sum,max_sum);
+            
+            // Update maxWealth if the current customer is richer
+            if (currentCustomerWealth > maxWealth) {
+                maxWealth = currentCustomerWealth;
+            }
         }
-        return max_sum;
+        
+        return maxWealth;
     }
 }
