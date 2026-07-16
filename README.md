@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0867-transpose-matrix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1089-duplicate-zeros) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1051-height-checker) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -305,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0118-pascals-triangle) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
