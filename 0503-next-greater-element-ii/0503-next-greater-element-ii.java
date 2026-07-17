@@ -1,21 +1,18 @@
 class Solution {
     public int[] nextGreaterElements(int[] nums) {
-        
-        int[] arr=new int[nums.length];
-        Arrays.fill(arr,-1);
-
-        for(int i=0;i<nums.length;i++){
-            for(int j=1;j<nums.length;j++){
-                 
-                 int k=(i+j)%nums.length;
-            
-                if(nums[k]>nums[i]){
-                    arr[i]=nums[k];
-                     break;
-                }
+        int n = nums.length;
+        int[] res = new int[n];
+        Arrays.fill(res,-1);
+        Stack<Integer> stack = new Stack<>();
+        for(int i = 0 ; i< 2*n;i++){
+            int num = nums[i%n];
+            while(!stack.isEmpty() && nums[stack.peek()] < num){
+                res[stack.pop()] = num;
+            }
+            if(i <n){
+                stack.push(i);
             }
         }
-
-        return arr;
+        return res ; 
     }
 }
