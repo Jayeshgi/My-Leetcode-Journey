@@ -1,41 +1,23 @@
 class Solution {
     public int[] nextGreaterElements(int[] nums) {
-        int[] ans = new int[nums.length];
-        Stack<Integer> stack = new Stack<>();
-        int left =0;
-         Arrays.fill(ans,-1);
-        for(int right =0; right< nums.length; right++){
-            while(true){
-            if(stack.isEmpty()){
-                stack.push(right);
-                break;
-            }
-            int idx = stack.peek();
-            if(nums[right]>nums[idx]){
-                ans[idx] = nums[right];
-                stack.pop();
-            }else{
-                stack.push(right);
-                break;
-            }
+        
+        int[] arr=new int[nums.length];
+        for(int i=0;i<nums.length;i++){
+            arr[i]=-1;
+        }
+
+        for(int i=0;i<nums.length;i++){
+            for(int j=1;j<nums.length;j++){
+                 
+                 int k=(i+j)%nums.length;
+            
+                if(nums[k]>nums[i]){
+                    arr[i]=nums[k];
+                     break;
+                }
             }
         }
-        for(int right =0; right< nums.length; right++){
-            while(true){
-            if(stack.isEmpty()){
-                stack.push(right);
-                break;
-            }
-            int idx = stack.peek();
-            if(nums[right]>nums[idx]){
-                ans[idx] = nums[right];
-                stack.pop();
-            }else{
-                stack.push(right);
-                break;
-            }
-            }
-        }   
-        return ans;
+
+        return arr;
     }
 }
