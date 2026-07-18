@@ -1,29 +1,24 @@
-// Java
 class Solution {
     public int largestRectangleArea(int[] heights) {
         int n = heights.length;
+        int maxArea = 0;
+
+        Deque<Integer> stack = new ArrayDeque<>();
         int[] left = new int[n];
         int[] right = new int[n];
-        Stack<Integer> stack = new Stack<>();
+        Arrays.fill(right, n);
 
-        // Nearest Smaller to Left
-        for (int i = 0; i < n; i++) {
-            while (!stack.isEmpty() && heights[stack.peek()] >= heights[i]) stack.pop();
+        for(int i = 0; i<n; i++){
+            while(!stack.isEmpty() && heights[stack.peek()] >= heights[i]){
+                right[stack.pop()] = i;
+            }
+
             left[i] = stack.isEmpty() ? -1 : stack.peek();
+
             stack.push(i);
         }
 
-        stack.clear(); // Reuse stack
-
-        // Nearest Smaller to Right
-        for (int i = n - 1; i >= 0; i--) {
-            while (!stack.isEmpty() && heights[stack.peek()] >= heights[i]) stack.pop();
-            right[i] = stack.isEmpty() ? n : stack.peek();
-            stack.push(i);
-        }
-
-        int maxArea = 0;
-        for (int i = 0; i < n; i++) {
+        for(int i =0; i<n; i++){
             int width = right[i] - left[i] - 1;
             maxArea = Math.max(maxArea, heights[i] * width);
         }
