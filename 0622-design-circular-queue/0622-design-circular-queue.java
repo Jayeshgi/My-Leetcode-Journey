@@ -1,13 +1,20 @@
+class Node{
+    Node next;  
+    int val;
+    public Node( int val,Node next){
+        this.next= next;
+        this.val=val;
+    }
+}
 class MyCircularQueue {
-    int[] arr;
+    Node head,tail;
     int count;
     int maxsize;
-    int head=0;
     public MyCircularQueue(int k) {
-         arr = new int[k];
+         head =null;
+         tail = null;
          count=0;
         maxsize=k;
-        head=0;
         
     }
     
@@ -15,7 +22,15 @@ class MyCircularQueue {
         if(isFull()){
             return false;
         }
-        arr[(head+count)%maxsize]= value;
+        Node node = new Node(value,null);
+        if(count == 0){
+            head = node;
+            tail=node;
+        }else{
+             tail.next = node;
+            tail = node;
+        }
+       
         count++;
         return true;
     }
@@ -24,7 +39,7 @@ class MyCircularQueue {
         if(isEmpty()){
             return false;
         }
-        head= (head+1)%maxsize;
+        head = head.next;
         count--;
         return true;
     }
@@ -34,14 +49,14 @@ class MyCircularQueue {
         return -1;
     
       }
-      return arr[head];   
+      return head.val;  
     }
     
     public int Rear() {
         if(isEmpty()){
             return -1;
         }
-        return arr[(head+count-1)%maxsize];
+        return tail.val;
     }
     
     public boolean isEmpty() {
