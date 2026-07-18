@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0200-number-of-islands](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0219-contains-duplicate-ii) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0404-sum-of-left-leaves) |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0617-merge-two-binary-trees) |
@@ -290,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0200-number-of-islands) |
 | [0867-transpose-matrix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1582-special-positions-in-a-binary-matrix) |
@@ -331,4 +335,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0394-decode-string) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
