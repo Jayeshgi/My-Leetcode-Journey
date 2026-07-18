@@ -1,27 +1,50 @@
 class Solution {
     public int largestRectangleArea(int[] heights) {
         int n = heights.length;
-        int maxArea = 0;
-
-        Deque<Integer> stack = new ArrayDeque<>();
-        int[] left = new int[n];
-        int[] right = new int[n];
-        Arrays.fill(right, n);
-
-        for(int i = 0; i<n; i++){
-            while(!stack.isEmpty() && heights[stack.peek()] >= heights[i]){
-                right[stack.pop()] = i;
+        int nsei[] = new int[n];
+        int psei[] = new int[n];
+        int max=0;
+        Stack<Integer> stack = new Stack<>();
+        Arrays.fill(nsei, n);
+        Arrays.fill(psei, -1);
+        for(int i = 0; i < n; i++){
+            while(true){
+                if(stack.isEmpty()){
+                    stack.push(i);
+                    break;
+                }
+                int idx = stack.peek();
+                if(heights[i]< heights[idx]){
+                    nsei[idx]=i;
+                    stack.pop();
+                }
+                else{
+                    stack.push(i);
+                    break;
+                }
             }
-
-            left[i] = stack.isEmpty() ? -1 : stack.peek();
-
-            stack.push(i);
         }
-
+        stack.clear();
+        for(int i = n-1; i >= 0; i--){
+            while(true){
+                if(stack.isEmpty()){
+                    stack.push(i);
+                    break;
+                }
+                int idx = stack.peek();
+                if(heights[i]< heights[idx]){
+                    psei[idx]=i;
+                    stack.pop();
+                }
+                else{
+                    stack.push(i);
+                    break;
+                }
+            }
+        }
         for(int i =0; i<n; i++){
-            int width = right[i] - left[i] - 1;
-            maxArea = Math.max(maxArea, heights[i] * width);
+            max = Math.max(max,heights[i]*(nsei[i]- psei[i]-1));
         }
-        return maxArea;
+        return max;
     }
 }
