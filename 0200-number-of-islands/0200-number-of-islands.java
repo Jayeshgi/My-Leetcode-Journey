@@ -18,23 +18,10 @@ for (int[] dir : dirs) {
 int nR = cR + dir[0],
 nC = cC + dir[1];
 
-if (nR >= grid.length) {
-continue;
-}
-if (nC >= grid[0].length) {
-continue;
-}
-if (nR < 0) {
+if (nR >= grid.length || nC >= grid[0].length || nR < 0 || nC < 0 || grid[nR][nC] == '0') {
 continue;
 }
 
-if (nC < 0) {
-continue;
-}
-
-if (grid[nR][nC] == '0') {
-continue;
-}
 grid[nR][nC] = '0';
 queue.add(new int[] {nR, nC});
 }
