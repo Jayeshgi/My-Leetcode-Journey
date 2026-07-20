@@ -29,15 +29,15 @@ class Solution {
             i++;
          }
          boolean palindrome =true;
-         int right = count -1;
-         for(int left = 0; left < count/2; left++){
-            if(arr[left] == arr[right]){
-                right--;
-            }else{
-                palindrome = false;
-                break;
-            }
-         }
-        return palindrome;
+         int right = count - 1;
+
+for(int left = 0; left < count / 2; left++){
+
+    if(arr[left] != arr[right]){
+        return false;
+    }
+    right--;
+}
+return true;
     }
 }
