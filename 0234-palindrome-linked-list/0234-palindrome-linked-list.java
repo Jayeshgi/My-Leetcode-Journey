@@ -35,6 +35,7 @@ class Solution {
                 right--;
             }else{
                 palindrome = false;
+                break;
             }
          }
         return palindrome;
