@@ -11,7 +11,7 @@
 class Solution {
     public boolean isPalindrome(ListNode head) {
         if(head == null){
-            return false;
+            return true;
         }
         ListNode curr = head;
         int count =0;
@@ -30,7 +30,7 @@ class Solution {
          }
          boolean palindrome =true;
          int right = count -1;
-         for(int left = 0; left < count; left++){
+         for(int left = 0; left < count/2; left++){
             if(arr[left] == arr[right]){
                 right--;
             }else{
