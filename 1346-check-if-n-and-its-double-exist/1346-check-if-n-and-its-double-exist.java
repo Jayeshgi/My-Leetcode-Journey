@@ -1,17 +1,18 @@
 class Solution {
     public boolean checkIfExist(int[] arr) {
+        int n = arr.length;
+     for(int i = 0; i < n; i++){
 
-        HashSet<Integer> set = new HashSet<>();
+    for(int j = 0; j < n; j++){
 
-        for(int num : arr){
-
-            if(set.contains(num * 2) || (num % 2 == 0 && set.contains(num / 2))){
-                return true;
-            }
-
-            set.add(num);
+        if(i != j && arr[i] == 2 * arr[j]){
+            return true;
         }
 
-        return false;
+    }
+
+}
+
+return false;
     }
 }
