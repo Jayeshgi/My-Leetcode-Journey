@@ -4,7 +4,7 @@ class Solution {
         Stack<Integer> stack = new Stack<>();
       
         stack.push(0);
-        for(int i = 0; i < temperatures.length; i =i+1){
+        for(int i = 1; i < temperatures.length; i =i+1){
             int currtemp= temperatures[i];
             while(!stack.isEmpty()){
                 int idx= stack.peek();
