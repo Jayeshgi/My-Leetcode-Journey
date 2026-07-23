@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1672-richest-customer-wealth) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Hash Table
 |  |
 | ------- |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -372,4 +374,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0200-number-of-islands) |
+## Greedy
+|  |
+| ------- |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 <!---LeetCode Topics End-->
