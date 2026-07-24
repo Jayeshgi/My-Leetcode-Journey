@@ -1,18 +1,27 @@
 class Solution {
     public int countPairs(List<Integer> nums, int target) {
-        int left=0;
-        int count =0;
-        int n = nums.size();
-        for(int i =0; i < n;i++){
-           int sum=0;
-            for(int j =i+1 ; j<n;j++){
-                sum = nums.get(i)+nums.get(j);
-    
-                if(sum< target){
-                    count++;
-                }
+
+        Collections.sort(nums);
+
+        int left = 0;
+        int right = nums.size() - 1;
+        int count = 0;
+
+        while (left < right) {
+
+            int sum = nums.get(left) + nums.get(right);
+
+            if (sum < target) {
+
+                count += right - left;
+                left++;
+
+            } else {
+
+                right--;
             }
         }
+
         return count;
     }
 }
