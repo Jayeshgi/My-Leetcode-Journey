@@ -1,21 +1,26 @@
+import java.util.Arrays;
+
 class Solution {
-  public int thirdMax(int[] nums) {
-    long max1 = Long.MIN_VALUE; // the maximum
-    long max2 = Long.MIN_VALUE; // the second maximum
-    long max3 = Long.MIN_VALUE; // the third maximum
+    public int thirdMax(int[] nums) {
 
-    for (final int num : nums)
-      if (num > max1) {
-        max3 = max2;
-        max2 = max1;
-        max1 = num;
-      } else if (max1 > num && num > max2) {
-        max3 = max2;
-        max2 = num;
-      } else if (max2 > num && num > max3) {
-        max3 = num;
-      }
+        Arrays.sort(nums);
 
-    return max3 == Long.MIN_VALUE ? (int) max1 : (int) max3;
-  }
+        int count = 1;
+
+        // Traverse from the end
+        for (int i = nums.length - 2; i >= 0; i--) {
+
+            // Found a new distinct number
+            if (nums[i] != nums[i + 1]) {
+                count++;
+
+                if (count == 3) {
+                    return nums[i];
+                }
+            }
+        }
+
+        // Less than 3 distinct numbers
+        return nums[nums.length - 1];
+    }
 }
