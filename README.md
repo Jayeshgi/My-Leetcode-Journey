@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1089-duplicate-zeros) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## String
 |  |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0394-decode-string) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Array
 |  |
 | ------- |
@@ -386,4 +388,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 <!---LeetCode Topics End-->
