@@ -1,32 +1,21 @@
 class Solution {
-
     public String reverseWords(String s) {
-
-        StringBuilder sb = new StringBuilder(s);
-
-        int start = 0;
-
-        for (int end = 0; end <= s.length(); end++) {
-
-            if (end == s.length() || s.charAt(end) == ' ') {
-
-                int left = start;
-                int right = end - 1;
-
-                while (left < right) {
-
-                    char temp = sb.charAt(left);
-                    sb.setCharAt(left, sb.charAt(right));
-                    sb.setCharAt(right, temp);
-
-                    left++;
-                    right--;
-                }
-
-                start = end + 1;
+     char[] arr=s.toCharArray();    
+     int first=0;
+     for(int i=0;i<=arr.length;i++){
+        if(i==arr.length || arr[i]==' '){
+            int left=first;
+            int right=i-1;
+            while(left<right){
+               char temp=arr[left];
+               arr[left]=arr[right];
+               arr[right]=temp;
+               left++;
+               right--; 
             }
+            first=i+1;
         }
-
-        return sb.toString();
+     }
+     return new String(arr);
     }
 }
