@@ -1,13 +1,20 @@
 class Solution {
     public int maxProduct(int n) {
+        int max1 = 0, max2 = 0;
 
-        char[] arr = Integer.toString(n).toCharArray();
+        while (n > 0) {
+            int digit = n % 10;
 
-        Arrays.sort(arr);
+            if (digit > max1) {
+                max2 = max1;
+                max1 = digit;
+            } else if (digit > max2) {
+                max2 = digit;
+            }
 
-        int largest = arr[arr.length - 1] - '0';
-        int secondLargest = arr[arr.length - 2] - '0';
+            n /= 10;
+        }
 
-        return largest * secondLargest;
+        return max1 * max2;
     }
 }
