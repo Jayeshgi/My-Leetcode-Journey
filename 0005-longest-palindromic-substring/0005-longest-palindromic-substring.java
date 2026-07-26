@@ -1,37 +1,41 @@
 class Solution {
+
+    private int start = 0;
+    private int maxLen = 0;
+
     public String longestPalindrome(String s) {
 
-        if (s == null || s.length() == 0) {
-            return "";
+        if (s == null || s.length() < 2) {
+            return s;
         }
-
-        String max = "";
 
         for (int i = 0; i < s.length(); i++) {
 
-            for (int j = i; j < s.length(); j++) {
+            // Odd length palindrome
+            expand(s, i, i);
 
-                int left = i;
-                int right = j;
-                boolean palindrome = true;
-
-                while (left < right) {
-
-                    if (s.charAt(left) != s.charAt(right)) {
-                        palindrome = false;
-                        break;
-                    }
-
-                    left++;
-                    right--;
-                }
-
-                if (palindrome && (j - i + 1) > max.length()) {
-                    max = s.substring(i, j + 1);
-                }
-            }
+            // Even length palindrome
+            expand(s, i, i + 1);
         }
 
-        return max;
+        return s.substring(start, start + maxLen);
+    }
+
+    private void expand(String s, int left, int right) {
+
+        while (left >= 0 &&
+               right < s.length() &&
+               s.charAt(left) == s.charAt(right)) {
+
+            left--;
+            right++;
+        }
+
+        int length = right - left - 1;
+
+        if (length > maxLen) {
+            maxLen = length;
+            start = left + 1;
+        }
     }
 }
