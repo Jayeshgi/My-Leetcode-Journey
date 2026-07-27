@@ -1,16 +1,21 @@
 class Solution {
     public int findDuplicate(int[] nums) {
-     Set<Integer> set = new HashSet<>();
-     int i =0;
-     while(i <= nums.length){
-        if(set.contains(nums[i])){
-            return nums[i];
-           
+       int  slow = nums[0];
+       int  fast = nums[0];
+
+        do{
+            slow = nums[slow];
+            fast = nums[nums[fast]];
         }
+        while(slow!=fast);
+            slow = nums[0];
         
-        set.add(nums[i]);
-        i++;
-     }
-     return -1;
+
+        while(slow!=fast){
+            slow = nums[slow];
+            fast = nums[fast];
+            
+        }
+        return slow;
     }
 }
