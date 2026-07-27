@@ -10,22 +10,14 @@
  */
 class Solution {
     public ListNode middleNode(ListNode head) {
-        ListNode curr = head;
-        int count =0;
-        if(head== null){
-            return null;
+        if (head == null) return null;
+        if (head.next == null) return head;
+        ListNode fast = head.next;
+        ListNode slow = head;
+        while (fast.next != null && fast.next.next != null){
+            fast = fast.next.next;
+            slow = slow.next;
         }
-        while(curr!=null){
-            count++;
-            curr = curr.next;
-        }
-        double value = Math.ceil(count/2);
-        curr = head;
-        int i=0;
-        while(i < value){
-            curr = curr.next;
-            i++;
-        }
-        return curr;
+        return slow.next;
     }
 }
