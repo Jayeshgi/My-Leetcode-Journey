@@ -4,26 +4,49 @@ class Solution {
         Map<Integer, Integer> map = new HashMap<>();
         long sum = 0;
         long max = 0;
+        int dups = 0;
 
-        for (int i = 0; i < nums.length; i++) {
-
-            // Add current element
-            sum += nums[i];
+        // First window
+        for (int i = 0; i < k; i++) {
             map.put(nums[i], map.getOrDefault(nums[i], 0) + 1);
+            if (map.get(nums[i]) == 2) {
+                dups++;
+            }
+            sum += nums[i];
+        }
 
-            // Keep window size = k
-            if (i >= k) {
-                sum -= nums[i - k];
+        if (dups == 0) {
+            max = sum;
+        }
 
-                map.put(nums[i - k], map.get(nums[i - k]) - 1);
+        // Slide the window
+        for (int i = k; i < nums.length; i++) {
 
-                if (map.get(nums[i - k]) == 0) {
-                    map.remove(nums[i - k]);
-                }
+            int add = nums[i];
+            int remove = nums[i - k];
+
+            // Add new element
+            map.put(add, map.getOrDefault(add, 0) + 1);
+            if (map.get(add) == 2) {
+                dups++;
+            }
+            sum += add;
+
+            // Remove old element
+            if (map.get(remove) == 2) {
+                dups--;
             }
 
-            // If window size is k and all elements are distinct
-            if (i >= k - 1 && map.size() == k) {
+            map.put(remove, map.get(remove) - 1);
+
+            if (map.get(remove) == 0) {
+                map.remove(remove);
+            }
+
+            sum -= remove;
+
+            // Update answer
+            if (dups == 0) {
                 max = Math.max(max, sum);
             }
         }
