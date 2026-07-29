@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0151-reverse-words-in-a-string) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0004-median-of-two-sorted-arrays) |
+| [0014-longest-common-prefix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0027-remove-element) |
@@ -422,4 +424,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
