@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0414-third-maximum-number) |
 | [0457-circular-array-loop](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0457-circular-array-loop) |
 | [0485-max-consecutive-ones](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0485-max-consecutive-ones) |
+| [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
 | [0493-reverse-pairs](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0503-next-greater-element-ii) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0013-roman-to-integer) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0202-happy-number) |
+| [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0728-self-dividing-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0118-pascals-triangle) |
 | [0392-is-subsequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0392-is-subsequence) |
+| [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
 | [0647-palindromic-substrings](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0647-palindromic-substrings) |
 ## Counting Sort
 |  |
@@ -443,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0394-decode-string) |
+| [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
 ## Union-Find
 |  |
 | ------- |
@@ -463,4 +467,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0187-repeated-dna-sequences) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
