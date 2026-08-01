@@ -1,21 +1,26 @@
 class Solution {
     public int characterReplacement(String s, int k) {
-        HashMap<Integer,Integer> mp = new HashMap<>();
-        int i=0,j=0;
-        int[] freq = new int[26];
-        int maxFreq = Integer.MIN_VALUE;
-        int ans=Integer.MIN_VALUE;
-        while(i<=j && j<s.length()){
-            freq[s.charAt(j)-'A']++;
-            maxFreq = Math.max(maxFreq,freq[s.charAt(j)-'A']);
-
-            while(j-i+1-maxFreq>k){
-                freq[s.charAt(i)-'A']--;
-                i++;
-            }
-            ans = Math.max(ans,j-i+1);
-            j++;
+    int i =0;
+    int j =0;
+    int maxC=0;
+    int max=0;
+    int[]counts = new int[26];
+    while(j<s.length()){
+        char c = s.charAt(j);
+        counts[c-'A'] =counts[c-'A']+1;
+        maxC = Math.max(maxC,counts[c-'A']);
+      
+        while((j-i+1)-maxC > k){
+            char d = s.charAt(i);
+            counts[d-'A']= counts[d-'A']-1;  
+            i++;
+            for(int l =0; l <26;l++){
+            maxC= Math.max(maxC,counts[l]);
         }
-        return ans;
+        } 
+         max = Math.max(max,j-i+1);
+         j++;
+    }       
+    return max;
     }
 }
