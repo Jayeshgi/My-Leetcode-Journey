@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0394-decode-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0647-palindromic-substrings](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0647-palindromic-substrings) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0457-circular-array-loop](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0496-next-greater-element-i) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0219-contains-duplicate-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0904-fruit-into-baskets) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
