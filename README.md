@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0042-trapping-rain-water) |
+| [0056-merge-intervals](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0088-merge-sorted-array) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0015-3sum) |
+| [0056-merge-intervals](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0215-kth-largest-element-in-an-array) |
