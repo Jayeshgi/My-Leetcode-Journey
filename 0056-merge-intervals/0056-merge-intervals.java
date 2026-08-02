@@ -13,6 +13,10 @@ class Solution {
                 list.add(intervals[i]);
             }
         }
-        return list.toArray(new int[list.size()][]);
+        int[][] res = new int[list.size()][2];
+        for(int i = 0 ; i <list.size(); i++){
+            res[i]= list.get(i);
+        }
+        return res;
     }
-    }
+}
