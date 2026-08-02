@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0739-daily-temperatures) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0867-transpose-matrix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0867-transpose-matrix) |
+| [0877-stone-game](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0904-fruit-into-baskets) |
 | [0941-valid-mountain-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0977-squares-of-a-sorted-array) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0728-self-dividing-numbers) |
+| [0877-stone-game](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
 | [0647-palindromic-substrings](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0647-palindromic-substrings) |
+| [0877-stone-game](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0877-stone-game) |
 ## Counting Sort
 |  |
 | ------- |
@@ -474,4 +477,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
