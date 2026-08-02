@@ -3,7 +3,7 @@ import java.util.List;
 
 class Solution {
     public int[][] intervalIntersection(int[][] firstList, int[][] secondList) {
-        List<int[]> list = new ArrayList<>();
+        List<int[]> res = new ArrayList<>();
 
         int n = firstList.length;
         int m = secondList.length;
@@ -23,7 +23,7 @@ class Solution {
             int endMin = Math.min(end1, end2);
 
             if (startMax <= endMin) {
-                list.add(new int[]{startMax, endMin});
+                res.add(new int[]{startMax, endMin});
             }
 
             if (end1 < end2) {
@@ -33,14 +33,6 @@ class Solution {
             }
         }
 
-       int[][] res = new int[list.size()][2];
-
-        for(int k = 0 ; k <list.size(); k++){
-
-            res[k]= list.get(k);
-
-        }
-
-        return res;
-}
+        return res.toArray(new int[res.size()][]);
+    }
 }
