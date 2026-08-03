@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0056-merge-intervals) |
+| [0066-plus-one](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0088-merge-sorted-array) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0202-happy-number) |
 | [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
