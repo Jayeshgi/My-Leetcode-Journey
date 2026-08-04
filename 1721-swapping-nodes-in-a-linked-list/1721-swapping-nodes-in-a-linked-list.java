@@ -10,28 +10,28 @@
  */
 class Solution {
     public ListNode swapNodes(ListNode head, int k) {
-        ListNode curr = head;
-        ListNode end = head;
+        ListNode c = head;
+        ListNode e = head;
 
-int count=1;
-    while(curr.next != null){
-        curr = curr.next;
-        count++;
+int co=1;
+    while(c.next != null){
+        c = c.next;
+        co++;
     }
-    curr = head;
+    c = head;
     int i=1;
     while(i < k){
-        curr = curr.next;
+        c = c.next;
         i++;
     }
     int j=1;
-    while(j < count-k+1){
-        end = end.next;
+    while(j < co-k+1){
+        e = e.next;
         j++;
     }
-    int temp = curr.val;
-    curr.val= end.val;
-    end.val= temp;
+    int t = c.val;
+    c.val= e.val;
+    e.val= t;
 return head;
 }
 }
