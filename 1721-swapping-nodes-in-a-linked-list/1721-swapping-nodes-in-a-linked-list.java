@@ -10,8 +10,7 @@
  */
 class Solution {
     public ListNode swapNodes(ListNode head, int k) {
-        ListNode c = head;
-        ListNode e = head;
+        ListNode c = head, e = head;
 
 int co=1;
     while(c.next != null){
