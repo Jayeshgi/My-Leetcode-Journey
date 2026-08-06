@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0202-happy-number) |
 | [0486-predict-the-winner](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0486-predict-the-winner) |
+| [0492-construct-the-rectangle](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0492-construct-the-rectangle) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0728-self-dividing-numbers) |
 | [0877-stone-game](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0877-stone-game) |
