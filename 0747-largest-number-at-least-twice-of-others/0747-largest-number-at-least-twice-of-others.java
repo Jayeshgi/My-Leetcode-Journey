@@ -1,28 +1,17 @@
 class Solution {
-
     public int dominantIndex(int[] nums) {
-
-        int max = nums[0];
-        int maxidx = 0;
-
-        for(int i = 1; i < nums.length; i++){
-
-            if(nums[i] > max){
-
-                max = nums[i];
-                maxidx = i;
+        int i,n=nums.length,in=0,max=0;
+        for(i=0;i<n;i++){
+            if(nums[i]>max){
+                max=nums[i];
+                in=i;
             }
         }
-
-        for(int i = 0; i < nums.length; i++){
-
-            if(i == maxidx)
-                continue;
-
-            if(max < 2 * nums[i])
+        for(i=0;i<n;i++){
+            if(nums[i]!=max && nums[i]*2>max){
                 return -1;
+            }
         }
-
-        return maxidx;
+        return in;
     }
 }
