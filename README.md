@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0118-pascals-triangle) |
+| [0128-longest-consecutive-sequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0200-number-of-islands](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0200-number-of-islands) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0160-intersection-of-two-linked-lists) |
@@ -508,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0200-number-of-islands) |
 ## Greedy
 |  |
