@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0056-merge-intervals) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0013-roman-to-integer) |
+| [0036-valid-sudoku](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0142-linked-list-cycle-ii) |
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0036-valid-sudoku) |
 | [0200-number-of-islands](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0200-number-of-islands) |
 | [0867-transpose-matrix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
