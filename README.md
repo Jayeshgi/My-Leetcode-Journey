@@ -545,4 +545,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0347-top-k-frequent-elements) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Jayeshgi/My-Leetcode-Journey/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
